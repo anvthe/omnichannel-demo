@@ -24,3 +24,112 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #09090b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ===== Modern Scrollbar ===== */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6366f1;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #3f3f46 transparent;
+}
+
+
+
+/* =========================================
+   PREMIUM LOGIN BACKGROUND
+========================================= */
+
+.login-bg {
+  position: relative;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.login-bg::before {
+  content: "";
+
+  position: absolute;
+
+  width:500px;
+  height:500px;
+
+  top: -250px;
+  right: -200px;
+
+  border-radius: 9999px;
+
+  background: radial-gradient(
+          circle,
+          rgba(0,0,0,.05),
+          transparent 70%
+  );
+
+  filter: blur(40px);
+}
+
+.login-bg::after {
+
+  content: "";
+
+  position: absolute;
+
+  width:350px;
+  height:350px;
+
+  bottom: -180px;
+  left: -150px;
+
+  border-radius: 9999px;
+
+  background: radial-gradient(
+          circle,
+          rgba(59,130,246,.08),
+          transparent 70%
+  );
+
+  filter: blur(50px);
+
+}
+
+/* subtle grid */
+
+.login-grid{
+
+  background-image:
+
+          linear-gradient(rgba(0,0,0,.04) 1px, transparent 1px),
+
+          linear-gradient(90deg, rgba(0,0,0,.04) 1px, transparent 1px);
+
+  background-size:60px 60px;
+
+}
